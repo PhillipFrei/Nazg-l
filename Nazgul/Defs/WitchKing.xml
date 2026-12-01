@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BotchJob_UndeadAnimalBase">
+    <defName>NZ_WitchKingRace</defName>
+    <label>Witch-king</label>
+    <description>A shadow in a crowned helm and tattered black robes. His sword is part of his spectral form.</description>
+    <statBases><MoveSpeed>4.6</MoveSpeed><ArmorRating_Sharp>0.35</ArmorRating_Sharp><ArmorRating_Blunt>0.20</ArmorRating_Blunt><ArmorRating_Heat>0.10</ArmorRating_Heat><FilthRate>0</FilthRate><Wildness>1</Wildness></statBases>
+    <race>
+      <intelligence>ToolUser</intelligence><body>Human</body><baseBodySize>1</baseBodySize><baseHealthScale>2</baseHealthScale>
+      <needsRest>false</needsRest><hasGenders>false</hasGenders><trainability>None</trainability>
+      <wildBiomes Inherit="False"/><lifeStageAges Inherit="False"><li><def>AnimalAdult</def><minAge>0</minAge></li></lifeStageAges>
+    </race>
+    <tools Inherit="False"><li><label>sword</label><capacities><li>Cut</li></capacities><power>24</power><cooldownTime>2.2</cooldownTime></li></tools>
+    <tradeTags Inherit="False"/><butcherProducts Inherit="False"/>
+  </ThingDef>
+  <PawnKindDef ParentName="AnimalKindBase">
+    <defName>NZ_WitchKing</defName><label>Witch-king</label><race>NZ_WitchKingRace</race><combatPower>300</combatPower>
+    <canArriveManhunter>false</canArriveManhunter><ecoSystemWeight>0</ecoSystemWeight>
+    <lifeStages Inherit="False"><li><bodyGraphicData><texPath>Nazgul/WitchKing</texPath><drawSize>1.7</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>Nazgul/WitchKing</texPath><drawSize>1.7</drawSize></dessicatedBodyGraphicData></li></lifeStages>
+  </PawnKindDef>
+</Defs>

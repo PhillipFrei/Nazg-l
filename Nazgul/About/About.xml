@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Nazgûl</name><author>Nazgûl Mod Project</author><packageId>nazgul.thenine</packageId>
+  <description>Development prototype: the Witch-king as a complete spectral figure. RimWorld 1.6. English and German. Not yet a raid or quest mod.</description>
+  <supportedVersions><li>1.6</li></supportedVersions>
+  <modDependencies><li><packageId>botchjob.profaned</packageId><displayName>The Profaned</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/3202008037</steamWorkshopUrl></li></modDependencies>
+  <loadAfter><li>botchjob.profaned</li><li>botchjob.divineorder</li><li>aragorn.armyofthedead</li></loadAfter>
+</ModMetaData>
